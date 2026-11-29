@@ -1,0 +1,5 @@
+HP Kasir (Chrome) → Web Kasir (Flask) → Firebase
+       ↓ (tombol Print)
+   Intent ke Aplikasi Bridge (Thermer/Bluetooth Printer+)
+       ↓
+   Printer iWare 58mm (Bluetooth Classic)
